@@ -1,0 +1,229 @@
+@import url("./reset.css");
+
+/* === Общие стили === */
+body {
+  font-family: Roboto, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex-grow: 1;
+  padding-top: 40px; /* Можно убрать или поменять */
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: #007bff;
+}
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #134b72;
+  margin: 24px 0;
+}
+
+.text {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* === Кнопка === */
+.btn {
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 3px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  margin: 20px 0;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* === Header === */
+.header {
+  background-color: #134b72;
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.link {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 8px 0;
+  transition: color 0.2s;
+}
+
+.link:hover {
+  color: #cce4ff;
+  text-decoration: none;
+}
+
+/* === Блок "О проекте" === */
+.about-section {
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+}
+
+.about-list {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.about-list li {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+/* === Список книг === */
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.book-item {
+  width: 200px;
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  border-radius: 4px;
+  transition: box-shadow 0.2s;
+}
+
+.book-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+  font-size: 48px;
+  color: #007bff;
+  display: inline-block;
+  margin: 20px auto;
+}
+
+.book-item img {
+  max-width: 100%;
+  height: auto;
+}
+
+.book-item-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.book-item-price {
+  margin-top: 8px;
+  color: #28a745;
+}
+
+.book-details__wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 40px;
+  padding: 32px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.book-details__image {
+  max-width: 240px;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.book-details__info {
+  flex: 1;
+}
+
+.book-details__title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #134b72;
+}
+
+.book-details__subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.book-details__authors,
+.book-details__price {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.book-details__btn {
+  margin-top: 16px;
+}
+
+.contact-page {
+  padding-top: 40px;
+  flex-grow: 1;
+}
+
+.contact-info {
+  margin-top: 24px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.contact-info a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* === Footer === */
+.footer {
+  background-color: #f5f5f5;
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 60px;
+  border-top: 1px solid #ddd;
+  color: #777;
+}
+
+.footer-container {
+  font-size: 14px;
+}
